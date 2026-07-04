@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="glow" cx="55%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#ccf60b" stop-opacity="0.85"/>
+      <stop offset="40%" stop-color="#b8e009" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ccf60b" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="mask">
+      <rect width="1024" height="1024" fill="url(#glow)"/>
+    </mask>
+  </defs>
+  <g mask="url(#mask)">
+    <line x1="0" y1="30" x2="1024" y2="30" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="50" x2="1024" y2="50" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="70" x2="1024" y2="70" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="90" x2="1024" y2="90" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="110" x2="1024" y2="110" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="130" x2="1024" y2="130" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="150" x2="1024" y2="150" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="170" x2="1024" y2="170" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="190" x2="1024" y2="190" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="210" x2="1024" y2="210" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="230" x2="1024" y2="230" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="250" x2="1024" y2="250" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="270" x2="1024" y2="270" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="290" x2="1024" y2="290" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="310" x2="1024" y2="310" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="330" x2="1024" y2="330" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="350" x2="1024" y2="350" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="370" x2="1024" y2="370" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="390" x2="1024" y2="390" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="410" x2="1024" y2="410" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="430" x2="1024" y2="430" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="450" x2="1024" y2="450" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="470" x2="1024" y2="470" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="490" x2="1024" y2="490" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="510" x2="1024" y2="510" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="530" x2="1024" y2="530" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="550" x2="1024" y2="550" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="570" x2="1024" y2="570" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="590" x2="1024" y2="590" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="610" x2="1024" y2="610" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="630" x2="1024" y2="630" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="650" x2="1024" y2="650" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="670" x2="1024" y2="670" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="690" x2="1024" y2="690" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="710" x2="1024" y2="710" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="730" x2="1024" y2="730" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="750" x2="1024" y2="750" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="770" x2="1024" y2="770" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="790" x2="1024" y2="790" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="810" x2="1024" y2="810" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="830" x2="1024" y2="830" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="850" x2="1024" y2="850" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="870" x2="1024" y2="870" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="890" x2="1024" y2="890" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="910" x2="1024" y2="910" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="930" x2="1024" y2="930" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="950" x2="1024" y2="950" stroke="#ccf60b" stroke-width="2.5"/>
+    <line x1="0" y1="970" x2="1024" y2="970" stroke="#ccf60b" stroke-width="3"/>
+    <line x1="0" y1="990" x2="1024" y2="990" stroke="#ccf60b" stroke-width="2.5"/>
+  </g>
+</svg>
