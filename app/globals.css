@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -7,7 +8,7 @@
 }
 
 :root {
-  --primary: #ccf60b;
+  --primary: #bae307;
   --primary-dim: rgba(204, 246, 11, 0.15);
   --primary-glow: rgba(204, 246, 11, 0.4);
   --bg-dark: #0d0d0d;
@@ -20,6 +21,7 @@
   --border-primary: rgba(204, 246, 11, 0.3);
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Space Grotesk', sans-serif;
+  --font-heading: 'Anton', sans-serif;
   --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   --shadow-primary: 0 0 40px rgba(204, 246, 11, 0.2);
 }
@@ -366,14 +368,48 @@ img { max-width: 100%; display: block; }
   position: relative;
   overflow: hidden;
   padding-top: 80px;
+  background-image: url('/hero_bg_green.png');
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse 70% 60% at 60% 50%, rgba(204,246,11,0.08) 0%, transparent 70%);
-  pointer-events: none;
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .hero{
+    background-image: url('/tablet_screen.png');
+  }
 }
+
+@media only screen and (max-width: 767px) {
+  .hero{
+    background-image: url('/mobile_screen.png');
+  }
+}
+
+/* .hero::before,
+.hero::after {
+  content: '';
+  position: absolute;
+  background-image: url('/hero_bg_green.png');
+  background-repeat: no-repeat;
+  background-size:cover;
+  z-index: 0;
+  opacity: 1;
+  pointer-events: none;
+} */
+
+/* .hero::before {
+  left: -30%;
+  top: 20%;
+  transform: rotate(-12deg);
+  transform-origin: top left;
+}
+
+.hero::after {
+  right: -5%;
+  top: 0%;
+  transform: rotate(10deg) scaleX(-1);
+} */
+
 
 .hero-grid {
   display: grid;
@@ -390,7 +426,6 @@ img { max-width: 100%; display: block; }
   font-size: 0.85rem;
   letter-spacing: 4px;
   text-transform: uppercase;
-  color: var(--primary);
   font-weight: 600;
   margin-bottom: 1.2rem;
   display: flex;
@@ -403,15 +438,16 @@ img { max-width: 100%; display: block; }
   display: inline-block;
   width: 32px;
   height: 1.5px;
-  background: var(--primary);
+  background: #ffffff;
 }
 
 .hero-name {
   font-size: clamp(3rem, 6vw, 5.5rem);
-  font-weight: 900;
+  font-family: var(--font-heading);
+  font-weight: 400;
   color: #fff;
   line-height: 1;
-  letter-spacing: -2px;
+  letter-spacing: -1px;
   margin-bottom: 0.4rem;
 }
 
@@ -434,7 +470,7 @@ img { max-width: 100%; display: block; }
 }
 
 .hero-desc {
-  color: var(--text-secondary);
+  color: #d9d9d9;
   font-size: 1.1rem;
   line-height: 1.8;
   max-width: 500px;
@@ -459,7 +495,7 @@ img { max-width: 100%; display: block; }
   width: 42px;
   height: 42px;
   border-radius: 8px;
-  border: 1px solid var(--border);
+  border: 1px solid #c1c1c1;
   display: flex;
   align-items: center;
   justify-content: center;
